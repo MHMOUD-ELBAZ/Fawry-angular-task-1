@@ -1,0 +1,46 @@
+<!-- <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+  @for (post of inputPost(); track post.id) {
+    <div class="card text-bg-success mb-3" style="max-width: 18rem;">
+      <div class="card-header">post id: {{ post.id }}</div>
+      <div class="card-header">user id: {{ post.userId }}</div>
+      <div class="card-body">
+        <h5 class="card-title">{{ post.title }}</h5>
+        <p class="card-text">{{ post.body }}</p>
+      </div>
+    </div>
+  }
+</div> -->
+
+<!-- <div class="container">
+  <div class="row">
+    @for (post of inputPost(); track post.id) {
+      <div class="col-md-4 mb-4">
+        <div class="card text-bg-success">
+          <div class="card-header">post id: {{ post.id }}</div>
+          <div class="card-header">user id: {{ post.userId }}</div>
+          <div class="card-body">
+            <h5 class="card-title">{{ post.title }}</h5>
+            <p class="card-text">{{ post.body }}</p>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div> -->
+
+<div class="container">
+  <div class="row">
+    @for (post of inputPost(); track post.id) {
+      <div class="col-md-4 mb-4">
+        <div class="card mb-3" [ngClass]="{'text-bg-danger' : post.id < 20, 'text-bg-info':post.id < 40, 'text-bg-success':post.id >= 40}" style="max-width: 18rem;">
+          <div class="card-header">post id: {{ post.id }}</div>
+          <div class="card-header">user id: {{ post.userId }}</div>
+          <div class="card-body">
+            <h5 class="card-title">{{ post.title }}</h5>
+            <p class="card-text">{{ post.body }}</p>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
